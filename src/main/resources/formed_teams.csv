@@ -1,0 +1,102 @@
+TeamID,MemberID,Name,Interest,Role,Skill,Score,Personality
+Team-1,P057,Participant_57,CS:GO,Attacker,7,54,Thinker
+Team-1,P079,Participant_79,Chess,Supporter,5,97,Leader
+Team-1,P085,Participant_85,Basketball,Coordinator,10,98,Leader
+Team-1,P046,Participant_46,CS:GO,Strategist,5,96,Leader
+Team-1,P045,Participant_45,Chess,Coordinator,2,68,Thinker
+Team-2,P005,Participant_5,CS:GO,Coordinator,9,82,Balanced
+Team-2,P018,Participant_18,FIFA,Defender,3,51,Thinker
+Team-2,P044,Participant_44,FIFA,Supporter,6,71,Balanced
+Team-2,P075,Participant_75,Valorant,Coordinator,8,53,Thinker
+Team-2,P078,Participant_78,FIFA,Defender,6,51,Thinker
+Team-3,P017,Participant_17,CS:GO,Attacker,10,77,Balanced
+Team-3,P035,Participant_35,Basketball,Coordinator,8,78,Balanced
+Team-3,P036,Participant_36,Chess,Strategist,9,65,Thinker
+Team-3,P084,Participant_84,FIFA,Supporter,5,63,Thinker
+Team-3,P086,Participant_86,FIFA,Strategist,9,89,Balanced
+Team-4,P063,Participant_63,Chess,Defender,8,60,Thinker
+Team-4,P066,Participant_66,Chess,Strategist,1,67,Thinker
+Team-4,P047,Participant_47,DOTA 2,Attacker,10,78,Balanced
+Team-4,P089,Participant_89,Chess,Supporter,6,75,Balanced
+Team-4,P093,Participant_93,CS:GO,Defender,4,51,Thinker
+Team-5,P091,Participant_91,FIFA,Strategist,10,98,Leader
+Team-5,P043,Participant_43,DOTA 2,Defender,2,100,Leader
+Team-5,P026,Participant_26,Chess,Strategist,8,74,Balanced
+Team-5,P010,Participant_10,Valorant,Coordinator,5,96,Leader
+Team-5,P064,Participant_64,CS:GO,Supporter,6,92,Leader
+Team-6,P006,Participant_6,CS:GO,Strategist,2,57,Thinker
+Team-6,P042,Participant_42,DOTA 2,Attacker,7,53,Thinker
+Team-6,P037,Participant_37,DOTA 2,Attacker,8,100,Leader
+Team-6,P077,Participant_77,FIFA,Attacker,2,89,Balanced
+Team-6,P067,Participant_67,Basketball,Attacker,1,92,Leader
+Team-7,P071,Participant_71,Chess,Strategist,8,70,Balanced
+Team-7,P056,Participant_56,Basketball,Strategist,4,86,Balanced
+Team-7,P014,Participant_14,FIFA,Supporter,3,73,Balanced
+Team-7,P059,Participant_59,DOTA 2,Supporter,4,79,Balanced
+Team-7,P016,Participant_16,CS:GO,Strategist,6,90,Leader
+Team-8,P020,Participant_20,Valorant,Coordinator,3,82,Balanced
+Team-8,P023,Participant_23,CS:GO,Defender,3,87,Balanced
+Team-8,P096,Participant_96,DOTA 2,Strategist,8,56,Thinker
+Team-8,P022,Participant_22,Chess,Attacker,9,97,Leader
+Team-8,P008,Participant_8,Valorant,Defender,10,81,Balanced
+Team-9,P072,Participant_72,DOTA 2,Attacker,5,61,Thinker
+Team-9,P012,Participant_12,DOTA 2,Attacker,3,63,Thinker
+Team-9,P094,Participant_94,CS:GO,Supporter,2,98,Leader
+Team-9,P004,Participant_4,Basketball,Supporter,4,91,Leader
+Team-9,P090,Participant_90,Chess,Coordinator,5,62,Thinker
+Team-10,P032,Participant_32,DOTA 2,Attacker,2,86,Balanced
+Team-10,P083,Participant_83,DOTA 2,Defender,10,75,Balanced
+Team-10,P028,Participant_28,CS:GO,Defender,8,90,Leader
+Team-10,P069,Participant_69,CS:GO,Supporter,5,68,Thinker
+Team-10,P031,Participant_31,Basketball,Strategist,8,97,Leader
+Team-11,P027,Participant_27,Chess,Attacker,6,53,Thinker
+Team-11,P804,lochana,CS:GO,Attacker,6,72,Balanced
+Team-11,P088,Participant_88,FIFA,Defender,4,92,Leader
+Team-11,P001,Participant_1,Chess,Strategist,2,95,Leader
+Team-11,P073,Participant_73,DOTA 2,Defender,8,100,Leader
+Team-12,P041,Participant_41,Basketball,Strategist,5,70,Balanced
+Team-12,P054,Participant_54,Valorant,Supporter,8,69,Thinker
+Team-12,P050,Participant_50,Basketball,Coordinator,5,70,Balanced
+Team-12,P025,Participant_25,FIFA,Coordinator,9,100,Leader
+Team-12,P040,Participant_40,Chess,Coordinator,9,100,Leader
+Team-13,P034,Participant_34,FIFA,Supporter,7,91,Leader
+Team-13,P013,Participant_13,DOTA 2,Defender,4,97,Leader
+Team-13,P021,Participant_21,FIFA,Strategist,4,64,Thinker
+Team-13,P048,Participant_48,Valorant,Defender,6,65,Thinker
+Team-13,P061,Participant_61,CS:GO,Strategist,7,98,Leader
+Team-14,P092,Participant_92,Basketball,Attacker,7,70,Balanced
+Team-14,P062,Participant_62,Basketball,Attacker,6,85,Balanced
+Team-14,P082,Participant_82,Valorant,Attacker,10,97,Leader
+Team-14,P074,Participant_74,FIFA,Supporter,3,82,Balanced
+Team-14,P003,Participant_3,FIFA,Defender,4,66,Thinker
+Team-15,P060,Participant_60,CS:GO,Coordinator,4,57,Thinker
+Team-15,P076,Participant_76,FIFA,Strategist,7,91,Leader
+Team-15,P068,Participant_68,Chess,Defender,1,80,Balanced
+Team-15,P039,Participant_39,FIFA,Supporter,5,66,Thinker
+Team-15,P053,Participant_53,DOTA 2,Defender,7,71,Balanced
+Team-16,P029,Participant_29,Basketball,Supporter,5,77,Balanced
+Team-16,P002,Participant_2,FIFA,Attacker,5,80,Balanced
+Team-16,P024,Participant_24,DOTA 2,Supporter,7,63,Thinker
+Team-16,P052,Participant_52,FIFA,Attacker,2,99,Leader
+Team-16,P011,Participant_11,Basketball,Strategist,8,84,Balanced
+Team-17,P058,Participant_58,Valorant,Defender,3,95,Leader
+Team-17,P015,Participant_15,DOTA 2,Coordinator,8,66,Thinker
+Team-17,P087,Participant_87,Basketball,Attacker,4,51,Thinker
+Team-17,P009,Participant_9,CS:GO,Supporter,6,62,Thinker
+Team-17,P049,Participant_49,Basketball,Supporter,3,95,Leader
+Team-18,P033,Participant_33,FIFA,Defender,7,65,Thinker
+Team-18,P080,Participant_80,Basketball,Coordinator,1,82,Balanced
+Team-18,P019,Participant_19,FIFA,Supporter,9,95,Leader
+Team-18,P065,Participant_65,DOTA 2,Coordinator,7,77,Balanced
+Team-19,P055,Participant_55,Chess,Coordinator,8,90,Leader
+Team-19,P038,Participant_38,Valorant,Defender,1,78,Balanced
+Team-19,P097,Participant_97,FIFA,Attacker,3,96,Leader
+Team-19,P007,Participant_7,DOTA 2,Attacker,5,93,Leader
+Team-20,P051,Participant_51,FIFA,Strategist,2,57,Thinker
+Team-20,P070,Participant_70,Basketball,Coordinator,1,96,Leader
+Team-20,P100,Participant_100,CS:GO,Coordinator,7,97,Leader
+Team-20,P081,Participant_81,FIFA,Strategist,10,52,Thinker
+Team-21,P098,Participant_98,CS:GO,Defender,5,83,Balanced
+Team-21,P030,Participant_30,CS:GO,Coordinator,4,54,Thinker
+Team-21,P095,Participant_95,CS:GO,Coordinator,2,84,Balanced
+Team-21,P099,Participant_99,Valorant,Supporter,3,66,Thinker
